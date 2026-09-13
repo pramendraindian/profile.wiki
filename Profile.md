@@ -1,39 +1,58 @@
-# PRAMENDRA SINGH
-AI & TECHNOLOGY LEADER | ENTERPRISE GENAI & AGENTIC AI | AI PLATFORMS | DISTRIBUTED SYSTEMS
-Cell# +91 7678497652 / +91 8800324560 | Gurugram, India | [pramendra.copilot@gmail.com](mailto:pramendra.copilot@gmail.com)  | [LinkedIn Profile](https://www.linkedin.com/in/pramendrasingh/) | [GitHub Profile](https://github.com/pramendraindian)
+**PRAMENDRA SINGH**
+
+# AI & TECHNOLOGY LEADER | ENTERPRISE GENAI & AGENTIC AI | AI PLATFORMS | DISTRIBUTED SYSTEMS
+
+Cell# +91 7678497652 / +91 8800324560 | Gurugram, India | [pramendra.copilot@gmail.com](mailto:pramendra.copilot@gmail.com) | [LinkedIn Profile](https://www.linkedin.com/in/pramendrasingh/) | [GitHub Profile](https://github.com/pramendraindian)
 
 # EXECUTIVE PROFILE
+
 AI & Technology Leader with 20 years of total experience and 17+ years of BFSI experience spanning enterprise engineering, distributed systems, AI platform architecture and technology transformation. Proven track record of taking complex, high-volume banking platforms from business need to production, combining GenAI/Agentic AI with resilient enterprise engineering. Hands-on architecture across LLM inference, RAG, intelligent chunking, vector search, MCP, secure APIs, Kafka event streaming, Spring Boot services, Angular Micro Frontends and Splunk observability. Experienced in leading cross-functional teams, architecture governance, engineering strategy, and production adoption of AI in regulated environments.
 
 # LEADERSHIP VALUE PROPOSITION
-* Enterprise AI Leadership – translate business, audit and compliance problems into scalable GenAI, Agentic AI and AI-platform roadmaps.
-* AI Platform Architecture – LLM inference, RAG, embeddings, vector databases, orchestration, secure APIs, evaluation, guardrails and observability.
-* Distributed Systems at Scale – event-driven Kafka architecture, Spring Boot/Python services, Angular Micro Frontends, asynchronous processing and resilient integrations.
-* Production Engineering – engineer for availability, traceability, operational visibility and controlled production rollout using Splunk observability and enterprise engineering standards.
-* BFSI Transformation – 17 years of banking technology experience across audit, compliance and mission-critical enterprise workflows.
-* People & Delivery Leadership –Led a 25-member engineering organization (15 direct reports) with accountability for architecture governance, delivery strategy, engineering standards, talent development and senior stakeholder engagement, driving execution aligned with business priorities.
+
+- **Enterprise AI Leadership** – Translate business, audit and compliance problems into scalable GenAI, Agentic AI and AI-platform roadmaps.
+
+- **AI Platform Architecture** – LLM inference, RAG, embeddings, vector databases, orchestration, secure APIs, evaluation, guardrails and observability.
+
+- **Distributed Systems at Scale** – Event-driven Kafka architecture, Spring Boot/Python services, Angular Micro Frontends, asynchronous processing and resilient integrations.
+
+- **Production Engineering** – Engineer for availability, traceability, operational visibility and controlled production rollout using Splunk observability and enterprise engineering standards.
+
+- **BFSI Transformation** – 17 years of banking technology experience across audit, compliance and mission-critical enterprise workflows.
+
+- **People & Delivery Leadership** – Led a **25-member engineering organization (15 direct reports)** with accountability for **architecture governance, delivery strategy, engineering standards, talent development and senior stakeholder engagement**, driving execution aligned with business priorities.
 
 # KEY IMPACTS
 
-* 5M+ document intelligence at enterprise scale: Faced a very large audit-document corpus; architected distributed ingestion, indexing and retrieval with RAG to enable semantic knowledge discovery across 5,000,000+ attachments.
-* 3M+ attachment modernization: Modernized and migrated 3,000,000+ audit attachments; designed scalable ingestion, storage, indexing and retrieval patterns to support continuity and future growth.
-* AI-powered audit productivity: Addressed time-consuming audit knowledge and test-design workflows; built RAG/Agentic AI capabilities using process/control context and policy knowledge to draft test plans and test steps for auditors.
-* Enterprise conversational intelligence: Solved fragmented audit data discovery; delivered an Audit Knowledge Engine using GPT-5.x, Microsoft Copilot Studio, MCP, FastAPI and Natural Language-to-SQL for deterministic, explainable enterprise queries.
-* Distributed audit platform: Supported business-critical, high-volume audit operations; led Microservices/Micro Frontend architecture using Kafka, Spring Boot, Python and Angular, with asynchronous processing and resilient integration patterns.
-* Operational intelligence: Enabled CIMA Insight Agent capabilities to generate insights across thousands of open and closed audit tickets, improving access to operational knowledge and historical issue intelligence.
-* Production observability: Addressed the operational complexity of distributed AI and microservice platforms; incorporated Splunk observability into the engineering stack to improve monitoring, troubleshooting and production visibility.
+- **5M+ document intelligence at enterprise scale:** Faced a very large audit-document corpus; architected distributed ingestion, indexing and retrieval with RAG to enable semantic knowledge discovery across **5,000,000+ attachments**.
+
+- **AI-powered audit productivity:** Addressed time-consuming audit knowledge and test-design workflows; built RAG/Agentic AI capabilities using process/control context and policy knowledge to draft test plans and test steps for auditors.
+
+- **Enterprise conversational intelligence:** Solved fragmented audit data discovery; delivered an Audit Knowledge Engine using **GPT-5.x, Microsoft Copilot Studio, MCP, FastAPI and Natural Language-to-SQL** for deterministic, explainable enterprise queries.
+
+- **Distributed audit platform:** Supported business-critical, high-volume audit operations; led Microservices/Micro Frontend architecture using **Kafka, Spring Boot, Python and Angular**, with asynchronous processing and resilient integration patterns.
+
+- **Operational intelligence:** Enabled CIMA Insight Agent capabilities to generate insights across **thousands of open and closed audit tickets**, improving access to operational knowledge and historical issue intelligence.
+
+- **Production observability:** Addressed the operational complexity of distributed AI and microservice platforms; incorporated **Splunk observability** into the engineering stack to improve monitoring, troubleshooting and production visibility.
 
 # CORE COMPETENCIES
+
 Enterprise AI Strategy • GenAI • Agentic AI • AI/ML • LLM Platforms • LLM Inferencing • RAG • AI Orchestration • AI Governance • Responsible AI • Guardrails • LLM Evaluation • Observability • Conversational AI • Semantic Search • Embeddings • Vector Search • MCP • Natural Language-to-SQL • Distributed Systems • Event-Driven Architecture • Microservices • Architecture Governance • Engineering Leadership • Program Delivery • Stakeholder Management • Risk Management • Mentoring • Hiring • Executive Communication
 
 # TECHNICAL SKILLS
-* GenAI: GPT-5.x, Microsoft Copilot Studio, MCP, RAG, AI Agents, LangChain, LangGraph, Prompt Engineering, Context Engineering, Function Calling
-* AI Platforms: LLM Inferencing via Orchestra Platform, Elastic Vector DB, FAISS In Memory Vector DB, Embeddings, Semantic Search, AI guardrails, AI Result Evaluation and observability
-* Distributed Engineering: RedHat Open shift Container, Kafka, Spring Boot, Python, FastAPI, .NET Core, C#, Microservices, asynchronous processing, resilient integration patterns
-* UI & Data: Angular, Micro Frontends, SQL Server, Oracle, Natural Language-to-SQL
-* Operations: Splunk Observability, production monitoring, incident/troubleshooting support
-* ML/Data: Machine Learning, Scikit-Learn, Pandas, Deep Learning, Neural Network
 
+- **GenAI:** GPT-5.x, Microsoft Copilot Studio, MCP, RAG, AI Agents, LangChain, LangGraph, Prompt Engineering, Context Engineering, Function Calling
+
+- **AI Platforms:** LLM Inferencing via Orchestra Platform, Elastic Vector DB, FAISS In-Memory Vector DB, Embeddings, Semantic Search, AI Guardrails, AI Result Evaluation and Observability
+
+- **Distributed Engineering:** Red Hat OpenShift Container, Kafka, Spring Boot, Python, FastAPI, .NET Core, C#, Microservices, asynchronous processing, resilient integration patterns
+
+- **UI & Data:** Angular, Micro Frontends, SQL Server, Oracle, Natural Language-to-SQL
+
+- **Operations:** Splunk Observability, production monitoring, incident/troubleshooting support
+
+- **ML/Data:** Machine Learning, Scikit-Learn, Pandas, Deep Learning, Neural Networks
 # AI & GENAI LEADERSHIP INITIATIVES
 
 ## Audit Document Analyzer Agent
