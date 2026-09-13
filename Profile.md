@@ -1,7 +1,8 @@
 # PRAMENDRA SINGH
 AI & TECHNOLOGY LEADER | ENTERPRISE GENAI & AGENTIC AI | AI PLATFORMS | DISTRIBUTED SYSTEMS
 Cell# +91 7678497652 / +91 8800324560 | Gurugram, India | [pramendra.copilot@gmail.com](mailto:pramendra.copilot@gmail.com)  | [LinkedIn Profile](https://www.linkedin.com/in/pramendrasingh/) | [GitHub Profile](https://github.com/pramendraindian)
-EXECUTIVE PROFILE
+
+# EXECUTIVE PROFILE
 AI & Technology Leader with 20 years of total experience and 17+ years of BFSI experience spanning enterprise engineering, distributed systems, AI platform architecture and technology transformation. Proven track record of taking complex, high-volume banking platforms from business need to production, combining GenAI/Agentic AI with resilient enterprise engineering. Hands-on architecture across LLM inference, RAG, intelligent chunking, vector search, MCP, secure APIs, Kafka event streaming, Spring Boot services, Angular Micro Frontends and Splunk observability. Experienced in leading cross-functional teams, architecture governance, engineering strategy, and production adoption of AI in regulated environments.
 LEADERSHIP VALUE PROPOSITION
 •	Enterprise AI Leadership – translate business, audit and compliance problems into scalable GenAI, Agentic AI and AI-platform roadmaps.
