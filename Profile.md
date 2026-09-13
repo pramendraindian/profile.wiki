@@ -1,4 +1,4 @@
-PRAMENDRA SINGH
+# PRAMENDRA SINGH
 AI & TECHNOLOGY LEADER | ENTERPRISE GENAI & AGENTIC AI | AI PLATFORMS | DISTRIBUTED SYSTEMS
 Cell# +91 7678497652 / +91 8800324560 | Gurugram, India | [pramendra.copilot@gmail.com](mailto:pramendra.copilot@gmail.com)  | [LinkedIn Profile](https://www.linkedin.com/in/pramendrasingh/) | [GitHub Profile](https://github.com/pramendraindian)
 EXECUTIVE PROFILE
