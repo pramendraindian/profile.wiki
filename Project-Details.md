@@ -1,4 +1,4 @@
-# AI & GenAI Projects @ Bank of America
+# AI & GenAI Projects
 
 ## 1. Audit Document Analyzer Agent
 
